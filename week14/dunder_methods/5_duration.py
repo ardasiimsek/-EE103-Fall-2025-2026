@@ -1,12 +1,3 @@
-class PlainDuration:
-    def __init__(self, hours, minutes):
-        self.hours = hours
-        self.minutes = minutes
-
-
-print(PlainDuration(2, 5))
-
-
 class Duration:
     def __init__(self, hours, minutes):
         self.hours = hours

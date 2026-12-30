@@ -1,15 +1,3 @@
-class ShortFraction:
-    def __init__(self, n, d):
-        self.num = n
-        self.denom = d
-
-    def __str__(self):
-        return str(self.num) + "/" + str(self.denom)
-
-
-print(ShortFraction(1, 2) == ShortFraction(2, 4))
-
-
 class Fraction:
     def __init__(self, n, d):
         self.num = n
